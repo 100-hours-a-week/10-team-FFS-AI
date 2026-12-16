@@ -45,7 +45,6 @@ python scripts/download_models.py
 uvicorn app.main:app --reload --port 8000
 ```
 
-API 문서: http://localhost:8000/docs
 
 ## 기술 스택
 
